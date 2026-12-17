@@ -6,9 +6,13 @@
   --line-strong: #444a56;
   --ink: #e8eaee;
   --muted: #9097a3;
-  --accent: #3b82f6;
-  --accent-ink: #fff;
-  --ok: #2fbf71;
+  --accent: #4f6fae;
+  --accent-hover: #46639c;
+  --accent-ink: #f2f5fb;
+  --sel-bg: #2b3342;
+  --sel-line: #4a5a78;
+  --sel-ink: #dbe3f3;
+  --ok: #3f8f66;
   --code-bg: #1e1e1e;
   --mono: 'Cascadia Code', 'JetBrains Mono', Consolas, ui-monospace, monospace;
   --sans: 'Segoe UI Variable', 'Segoe UI', system-ui, -apple-system, sans-serif;
@@ -34,7 +38,7 @@ button {
 }
 
 button:focus-visible {
-  outline: 2px solid var(--accent);
+  outline: 2px solid var(--sel-line);
   outline-offset: 2px;
 }
 
@@ -95,7 +99,8 @@ button:focus-visible {
 }
 
 .btn.primary:hover {
-  background: #2f74e6;
+  background: var(--accent-hover);
+  border-color: var(--accent-hover);
 }
 
 .btn.small {
@@ -107,7 +112,7 @@ button:focus-visible {
 .mini.ok {
   background: var(--ok);
   border-color: var(--ok);
-  color: #04170d;
+  color: #f0f7f3;
 }
 
 /* ---------- zadaci ---------- */
@@ -144,8 +149,12 @@ button:focus-visible {
 }
 
 .zadaci button.on {
-  border-color: var(--accent);
-  background: color-mix(in srgb, var(--accent) 14%, var(--surface));
+  border-color: var(--sel-line);
+  background: var(--sel-bg);
+}
+
+.zadaci button.on span {
+  color: #a9b6cf;
 }
 
 /* ---------- radni prostor ---------- */
@@ -211,8 +220,9 @@ button:focus-visible {
 }
 
 .seg button.on {
-  background: var(--accent);
-  color: var(--accent-ink);
+  background: var(--sel-bg);
+  box-shadow: inset 0 0 0 1px var(--sel-line);
+  color: var(--sel-ink);
 }
 
 .btn.veliko {
@@ -248,7 +258,7 @@ button:focus-visible {
 }
 
 .lista li.on {
-  border-color: var(--line);
+  border-color: var(--line-strong);
   background: var(--surface-2);
 }
 

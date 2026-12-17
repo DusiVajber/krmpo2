@@ -81,11 +81,6 @@ function render() {
 
   const top = el('header', 'top')
   top.innerHTML = `<div class="brand"><h1>Zadaci</h1><p>Windows Forms · klasa, unos, čuvanje u fajl i grafikon</p></div>`
-  const sve = el('button', 'btn ghost', '<span class="natpis">Kopiraj sva 3 zadatka</span>') as HTMLButtonElement
-  sve.type = 'button'
-  sve.title = 'Sva tri zadatka, svaki sa izabranim kontrolama'
-  sve.onclick = () => kopiraj(ZADACI.map((z) => `${z.naslov.toUpperCase()}\n\n${tekstZadatka(fajlovi(z, izborZa(z)))}`).join('\n\n\n'), sve)
-  top.appendChild(sve)
   app.appendChild(top)
 
   const nav = el('nav', 'zadaci')
